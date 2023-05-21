@@ -3,14 +3,14 @@
 
 You will need experience with the following tools. If you cannot figure things out, read the tool readmes
 Requirements:
-PIXI 1.31 or higher
-GPS 1.4.21 or higher
-UberASM Tool 1.6 or higher
-Lunar Magic 3.30 or higher
-AddMusicK / AddmusicKFF
-Clean SMW ROM, patched with SA-1 (optinal)
-Asar 1.81 or newer
-No more sprite tile limits (not needed if using SA-1)
+* PIXI 1.31 or higher
+* GPS 1.4.21 or higher
+* UberASM Tool 1.6 or higher
+* Lunar Magic 3.30 or higher
+* AddMusicK / AddmusicKFF
+* Clean SMW ROM, patched with SA-1 (optinal)
+* Asar 1.81 or newer
+* No more sprite tile limits (not needed if using SA-1)
 
 # Step 1
 Keep track of this patch in a patches list. This can save you from a headache (or worse) later
