@@ -1,1 +1,1 @@
-Welcome to the SmwCustomPowerups wiki!
+Go to the Installation tab to learn how to install the patch
